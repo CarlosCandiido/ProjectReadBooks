@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <main class="h-screen flex">
+        <div class=" relative w-1/2 bg-[url('./Book-image.jpg')] ">
+            <div class="absolute w-full bg-linear-to-b from-[#4444445d] to-black h-screen"></div>
+            <h1 class="absolute p-5 py-20 text-6xl text-[#006970] font-bold">ReadBooks</h1>
+        </div>
+        <div class="p-16 w-1/2">
+            <div class="bg-[#E7E8E9] w-[50%] p-1 rounded-md">
+                <button id="btnLogin" class="bg-[#006970] text-white px-15 py-2 rounded-lg">Login</button>
+                <button id="btnCadastro" class="px-15 py-2 rounded-lg">Create Account</button>
+            </div>
+            <h2 class="text-2xl pt-3">Iniciar Sessão</h2>
+            <p>Insira seus dados para acessar sua estante</p>
+            <form onsubmit="HandleLogin(event)" id="form-login" class="py-5 w-[58%]">
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="emailLogin"
+                        class="w-full border p-2 rounded-md border-[#E7E8E9] mt-2">
+                </div>
+                <div>
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senhaLogin"
+                        class="w-full border p-2 rounded-md border-[#E7E8E9] mt-2">
+                </div>
+
+                <div class="flex justify-between">
+                    <div>
+                        <input type="checkbox" name="" id="">
+                        <label for="">Mantenha-me Logado</label>
+                    </div>
+                    <a href="#esqueceu-senha">Esqueceu a senha?</a>
+                </div>
+                <button class="w-full bg-[#006970] text-white px-15 py-2 rounded-lg">Entrar</button>
+
+            </form>
+            <form onsubmit="HandleCadastro(event)" id="form-cadastro" class="hidden">
+                <div>
+                    <label for="nome">Email</label>
+                    <input type="text" name="nome" id="nome">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="emailCadastro">
+                </div>
+                <div>
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senhaCadastro">
+                </div>
+                <button type="submit">Cadastrar</button>
+            </form>
+            <p class="text-center mt-40">&copy; Todos os direitos reservados. 2026</p>
+
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>
